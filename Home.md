@@ -3,6 +3,7 @@
 ## Glossary of Scala Terms
 * [Call by Reference](https://github.com/ryandavidhartman/ScalaSchool/wiki/Evaluation-Rules)
 * [Call by Value](https://github.com/ryandavidhartman/ScalaSchool/wiki/Evaluation-Rules)
+* [Currying](https://github.com/ryandavidhartman/ScalaSchool/wiki/Currying)
 * [Evaluation Rules](https://github.com/ryandavidhartman/ScalaSchool/wiki/Evaluation-Rules)
 * [Higher Order Functions](https://github.com/ryandavidhartman/ScalaSchool/wiki/Higher-order-functions) 
 * [Lazy Evaluation](https://github.com/ryandavidhartman/ScalaSchool/wiki/Evaluation-Rules)
