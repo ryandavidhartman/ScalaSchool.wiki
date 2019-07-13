@@ -12,4 +12,5 @@
 * [Object Oriented Programming](https://github.com/ryandavidhartman/ScalaSchool/wiki/Classes)
 * [Operators](https://github.com/ryandavidhartman/ScalaSchool/wiki/Operators)
 * [Packages](https://github.com/ryandavidhartman/ScalaSchool/wiki/Classes#class-hierarchies)
+* [Variance](https://github.com/ryandavidhartman/ScalaSchool/wiki/Variance)
 
