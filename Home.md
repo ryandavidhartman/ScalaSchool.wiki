@@ -5,6 +5,7 @@
 * [Call by Value](https://github.com/ryandavidhartman/ScalaSchool/wiki/Evaluation-Rules)
 * [Classes](https://github.com/ryandavidhartman/ScalaSchool/wiki/Classes)
 * [Class Hierarchies](https://github.com/ryandavidhartman/ScalaSchool/wiki/Classes#class-hierarchies)
+* [Collections](https://github.com/ryandavidhartman/ScalaSchool/wiki/Collections)
 * [Currying](https://github.com/ryandavidhartman/ScalaSchool/wiki/Currying)
 * [Evaluation Rules](https://github.com/ryandavidhartman/ScalaSchool/wiki/Evaluation-Rules)
 * [Higher Order Functions](https://github.com/ryandavidhartman/ScalaSchool/wiki/Higher-order-functions) 
