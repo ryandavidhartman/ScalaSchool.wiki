@@ -1,0 +1,2 @@
+[Home](https://github.com/ryandavidhartman/ScalaSchool/wiki)
+[Glossary of Scala Terms](https://github.com/ryandavidhartman/ScalaSchool/https://github.com/ryandavidhartman/ScalaSchool/wiki/ScalaCheatSheet)
