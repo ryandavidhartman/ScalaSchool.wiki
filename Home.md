@@ -9,4 +9,5 @@
 * [Higher Order Functions](https://github.com/ryandavidhartman/ScalaSchool/wiki/Higher-order-functions) 
 * [Lazy Evaluation](https://github.com/ryandavidhartman/ScalaSchool/wiki/Evaluation-Rules)
 * [Object Oriented Programming](https://github.com/ryandavidhartman/ScalaSchool/wiki/Classes)
+* [Operators](https://github.com/ryandavidhartman/ScalaSchool/wiki/Operators)
 
