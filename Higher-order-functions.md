@@ -1,6 +1,4 @@
-## Higher order functions
-
-These are functions that take a function as a parameter or return functions.
+Higher order functions are functions that take a function as a parameter or return functions.
 
 <!-- code -->
 ```scala
