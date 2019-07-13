@@ -1,2 +1,6 @@
 * [Home](https://github.com/ryandavidhartman/ScalaSchool/wiki)
 * [Glossary of Scala Terms](https://github.com/ryandavidhartman/ScalaSchool/https://github.com/ryandavidhartman/ScalaSchool/wiki/ScalaCheatSheet)
+** [Call by Reference](https://github.com/ryandavidhartman/ScalaSchool/wiki/Evaluation-Rules)
+** [Call by Value](https://github.com/ryandavidhartman/ScalaSchool/wiki/Evaluation-Rules)
+** [Evaluation Rules](https://github.com/ryandavidhartman/ScalaSchool/wiki/Evaluation-Rules)
+** [Lazy Evalution](https://github.com/ryandavidhartman/ScalaSchool/wiki/Evaluation-Rules)
