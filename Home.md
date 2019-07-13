@@ -14,5 +14,6 @@
 * [Operators](https://github.com/ryandavidhartman/ScalaSchool/wiki/Operators)
 * [Packages](https://github.com/ryandavidhartman/ScalaSchool/wiki/Classes#class-hierarchies)
 * [Pattern Matching](https://github.com/ryandavidhartman/ScalaSchool/wiki/Pattern-Matching)
+* [Tuples](https://github.com/ryandavidhartman/ScalaSchool/wiki/Tuples)
 * [Variance](https://github.com/ryandavidhartman/ScalaSchool/wiki/Variance)
 
