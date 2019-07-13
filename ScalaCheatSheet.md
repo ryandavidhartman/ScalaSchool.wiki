@@ -1,16 +1,5 @@
 # Scala School Cheat Sheet
 
-
-## Pairs (similar for larger Tuples)
-
-<!-- code -->
-```scala
-    val pair = ("answer", 42)   // type: (String, Int)
-    val (label, value) = pair   // label = "answer", value = 42  
-    pair._1 // "answer"  
-    pair._2 // 42  
-```
-
 ## Ordering
 
 There is already a class in the standard library that represents orderings: `scala.math.Ordering[T]` which contains
