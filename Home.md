@@ -16,6 +16,7 @@
 * [Ordering](https://github.com/ryandavidhartman/ScalaSchool/wiki/Ordering)
 * [Packages](https://github.com/ryandavidhartman/ScalaSchool/wiki/Classes#class-hierarchies)
 * [Pattern Matching](https://github.com/ryandavidhartman/ScalaSchool/wiki/Pattern-Matching)
+* [Reactive Systems](https://github.com/ryandavidhartman/ScalaSchool/wiki/Reactive-Systems)
 * [Tuples](https://github.com/ryandavidhartman/ScalaSchool/wiki/Tuples)
 * [Variance](https://github.com/ryandavidhartman/ScalaSchool/wiki/Variance)
 
