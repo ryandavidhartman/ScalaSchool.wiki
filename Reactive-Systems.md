@@ -8,4 +8,4 @@ In general reactive applications are written with the following concepts in mind
 * React to users -> responsive
 
 
-
+![reactive-systems](https://github.com/ryandavidhartman/ScalaSchool/blob/master/imgs/reactive-traits.svg)
