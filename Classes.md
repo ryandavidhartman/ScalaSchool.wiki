@@ -10,6 +10,12 @@ Classes in Scala cannot have static members. You can use objects (see below) to 
 ## Traits
 Traits are like interfaces in Java, but they can also contain concrete members, i.e. method implementations or field definitions.
 
+<!-- code -->
+```scala
+        trait Planar { ... }
+        class Square extends Shape with Planar
+```
+
 ## Objects
 Object in Scala are like classes, but for every object definition there is only one single instance. It is not possible to create instances of objects using new, instead you can just access the members (methods or fields) of an object using its name.
 
@@ -55,24 +61,7 @@ In Scala, everything can be imported, not only class names. So for instance if y
     object MyObject extends TopLevel { ... } // defines a singleton object. No other instance can be created
 ```
 
-To create a runnable application in Scala:
 
-
-<!-- code -->
-```scala
-    object Hello {  
-      def main(args: Array[String]) = println("Hello world")  
-    }
-```
-    
-or
-
-<!-- code -->
-```scala
-    object Hello extends App {
-      println("Hello World")
-    }
-```
 
 ## Class Organization
 
@@ -84,14 +73,6 @@ or
 - They can also be directly referenced in the code with the fully qualified name (`new myPackage.MyClass1`)
 
 - All members of packages `scala` and `java.lang` as well as all members of the object `scala.Predef` are automatically imported.
-
-- Traits are similar to Java interfaces, except they can have non-abstract members:
-
-<!-- code -->
-```scala
-        trait Planar { ... }
-        class Square extends Shape with Planar
-```
 
 - General object hierarchy:
 
