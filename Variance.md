@@ -8,9 +8,9 @@ Given `A <: B`  (i.e. A is a subtype of B)
 
 <!-- code -->
 ```scala
-    class C[+A] { ... } // C is covariant
-    class C[-A] { ... } // C is contravariant
-    class C[A]  { ... } // C is nonvariant
+   class C[+A] { ... } // C is covariant
+   class C[-A] { ... } // C is contravariant
+   class C[A]  { ... } // C is nonvariant
 ```
 
 Examples:
@@ -59,15 +59,15 @@ Therefore `Functions` must be contravariant in their *argument* types and covari
 <!-- code -->
 ```scala
     
-    class Seq[+T] Lists etc. are covariant, and can be because they are immutable
+  class Seq[+T] Lists etc. are covariant, and can be because they are immutable
 
-    class Array[+T] {
-      def update(x: T)
-    } // variance checks fails
+  class Array[+T] {
+    def update(x: T)
+  } // variance checks fails
 
-   trait Function1[-T, +U] {
-      def apply(x: T): U
-    } // Variance check is OK because T is contravariant and U is covariant
+ trait Function1[-T, +U] {
+    def apply(x: T): U
+  } // Variance check is OK because T is contravariant and U is covariant
 ```
 
 Find out more about variance in
