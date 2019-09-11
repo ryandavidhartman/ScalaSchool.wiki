@@ -54,15 +54,20 @@ a call f2(cat) can be replaced with f1(cat).  f1(cat) returns a car.  That match
 
 Therefore `Functions` must be contravariant in their *argument* types and covariant in their *result* types, e.g.
 
+# Summary
+
 <!-- code -->
 ```scala
-    trait Function1[-T, +U] {
-      def apply(x: T): U
-    } // Variance check is OK because T is contravariant and U is covariant
+    
+    class Seq[+T] Lists etc. are covariant, and can be because they are immutable
 
     class Array[+T] {
       def update(x: T)
     } // variance checks fails
+
+   trait Function1[-T, +U] {
+      def apply(x: T): U
+    } // Variance check is OK because T is contravariant and U is covariant
 ```
 
 Find out more about variance in
