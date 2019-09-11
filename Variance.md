@@ -15,8 +15,8 @@ Given `A <: B`  (i.e. A is a subtype of B)
 
 Examples:
 1. Should `List[T]` be covariant or contravariant?
-Well given `Cat :< Animal` Now can I use a `List[Cat]` anywhere a `List[Animal]` is used?  Yes.
-This means `List[Cat] :< List[Animal]`.  So `List[T]` follows with subtype arrangement of `T`.  Therefore List is covariant.
+Well given `Cat <: Animal` Now can I use a `List[Cat]` anywhere a `List[Animal]` is used?  Yes.
+This means `List[Cat] <: List[Animal]`.  So `List[T]` follows with subtype arrangement of `T`.  Therefore List is covariant.
 
 2. Ok should `Array[T]` also be covarient?
 Turns out no!  Why?  Well arrays are mutable, so if Array[T] *was* covariant you could do:
@@ -27,7 +27,7 @@ Turns out no!  Why?  Well arrays are mutable, so if Array[T] *was* covariant you
    val sally: Array[Any] = bob
    sally(0) = "string"
 ```
-This would be possible since `Cat :< Any` and if `Array[T]` was covariant then we could use a `Array[Cat]` in a place where an `Array[Any]` was required.
+This would be possible since `Cat <: Any` and if `Array[T]` was covariant then we could use a `Array[Cat]` in a place where an `Array[Any]` was required.
 
 3. So in general *mutable* containers are `invariant` and *mutable* containers are `covariant`
 
@@ -36,15 +36,15 @@ This would be possible since `Cat :< Any` and if `Array[T]` was covariant then w
 # Variance for function parameters and return types
 Let's consider variance of function types with respect to their parameters and return types.
 
-If `P1 <: P2` and `R1 <: R2`, then should `P1 => R1 :< P2 => R2` be true?
+If `P1 <: P2` and `R1 <: R2`, then should `P1 => R1 <: P2 => R2` be true?
 Nope!  Here is why, say:
 * `f1 = Cat => Car`
 * `f2 = Animal => Vehicle`
 
-So is `Cat => Car :< Animal => Vehicle`?  Well if it *was* then I could use `f1` anywhere I use `f2`.  But I can't replace f2(animal) with f1(animal).  Therefore  `Cat => Car :< Animal => Vehicle` is out!
+So is `Cat => Car :< Animal => Vehicle`?  Well if it *was* then I could use `f1` anywhere I use `f2`.  But I can't replace f2(animal) with f1(animal).  Therefore  `Cat => Car <: Animal => Vehicle` is out!
 
 
-Ok what about If `P1 <: P2` and `R1 <: R2`, then should `P2 => R1 :< P1 => R2` be true?
+Ok what about If `P1 <: P2` and `R1 <: R2`, then should `P2 => R1 <: P1 => R2` be true?
 Yes!  
 * `f1 = Animal => Car`
 * `f2 = Cat => Vehicle`
