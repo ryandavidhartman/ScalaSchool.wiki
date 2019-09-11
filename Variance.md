@@ -58,7 +58,6 @@ Therefore `Functions` must be contravariant in their *argument* types and covari
 
 <!-- code -->
 ```scala
-    
   class Seq[+T] Lists etc. are covariant, and can be because they are immutable
 
   class Array[+T] {
