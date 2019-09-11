@@ -34,16 +34,23 @@ This would be possible since `Cat :< Any` and if `Array[T]` was covariant then w
 
 
 # Variance for function parameters and return types
+Let's consider variance of function types with respect to their parameters and return types.
 
-For a function, if `P1 <: P2` and `R1 <: R2`, then `P2 => R1 <: P1 => R2`.
+If `P1 <: P2` and `R1 <: R2`, then should `P1 => R1 :< P2 => R2` be true?
+Nope!  Here is why, say:
+* `f1 = Cat => Car`
+* `f2 = Animal => Vehicle`
 
-Examples:
-Say `Cat :< Animal` and `Car :< Vehicle` and we have two functions:
+So is `Cat => Car :< Animal => Vehicle`?  Well if it *was* then I could use `f1` anywhere I use `f2`.  But I can't replace f2(animal) with f1(animal).  Therefore  `Cat => Car :< Animal => Vehicle` is out!
+
+
+Ok what about If `P1 <: P2` and `R1 <: R2`, then should `P2 => R1 :< P1 => R2` be true?
+Yes!  
 * `f1 = Animal => Car`
 * `f2 = Cat => Vehicle`
 
 Can I use f1, anywhere f2 was used?  Yes!  f2 takes an `Cat` and returns a `Vehicle`.  Does this work for f1?  Yep
-I can call f1 with a `cat`, and I expect back a `vehicle`, `f1` will give me back a `Car` which works as `Vehicle`.    
+a call f2(cat) can be replaced with f1(cat).  f1(cat) returns a car.  That matches the expected type for f1!     
 
 Therefore `Functions` must be contravariant in their *argument* types and covariant in their *result* types, e.g.
 
