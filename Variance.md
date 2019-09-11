@@ -29,7 +29,7 @@ Turns out no!  Why?  Well arrays are mutable, so if Array[T] *was* covariant you
 ```
 This would be possible since `Cat <: Any` and if `Array[T]` was covariant then we could use a `Array[Cat]` in a place where an `Array[Any]` was required.
 
-3. So in general *mutable* containers are `invariant` and *mutable* containers are `covariant`
+3. So in general *mutable* containers are `invariant` and *immutable* containers are `covariant`
 
 
 
