@@ -35,9 +35,17 @@ This would be possible since `Cat :< Any` and if `Array[T]` was covariant then w
 
 # Variance for function parameters and return types
 
-For a function, if `A2 <: A1` and `B1 <: B2`, then `A1 => B1 <: A2 => B2`.
+For a function, if `P1 <: P2` and `R1 <: R2`, then `P2 => R1 <: P1 => R2`.
 
-Functions must be contravariant in their argument types and covariant in their result types, e.g.
+Examples:
+Say `Cat :< Animal` and `Car :< Vehicle` and we have two functions:
+* `f1 = Animal => Car`
+* `f2 = Cat => Vehicle`
+
+Can I use f1, anywhere f2 was used?  Yes!  f2 takes an `Cat` and returns a `Vehicle`.  Does this work for f1?  Yep
+I can call f1 with a `cat`, and I expect back a `vehicle`, `f1` will give me back a `Car` which works as `Vehicle`.    
+
+Therefore `Functions` must be contravariant in their *argument* types and covariant in their *result* types, e.g.
 
 <!-- code -->
 ```scala
