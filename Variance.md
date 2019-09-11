@@ -1,10 +1,10 @@
-Given `A <: B`
+# Variance in parametrized types
 
-If `C[A] <: C[B]`, `C` is covariant
+Given `A <: B`  (i.e. A is a subtype of B)
 
-If `C[A] >: C[B]`, `C` is contravariant
-
-Otherwise C is nonvariant
+* If `C[A] <: C[B]`, `C` is covariant
+* If `C[A] >: C[B]`, `C` is contravariant
+* Otherwise C is nonvariant
 
 <!-- code -->
 ```scala
@@ -12,6 +12,28 @@ Otherwise C is nonvariant
     class C[-A] { ... } // C is contravariant
     class C[A]  { ... } // C is nonvariant
 ```
+
+Examples:
+1. Should `List[T]` be covariant or contravariant?
+Well given `Cat :< Animal` Now can I use a `List[Cat]` anywhere a `List[Animal]` is used?  Yes.
+This means `List[Cat] :< List[Animal]`.  So `List[T]` follows with subtype arrangement of `T`.  Therefore List is covariant.
+
+2. Ok should `Array[T]` also be covarient?
+Turns out no!  Why?  Well arrays are mutable, so if Array[T] *was* covariant you could do:
+
+<!-- code -->
+```scala
+   val bob = Array[Cat](cat1, cat2, cat3)
+   val sally: Array[Any] = bob
+   sally(0) = "string"
+```
+This would be possible since `Cat :< Any` and if `Array[T]` was covariant then we could use a `Array[Cat]` in a place where an `Array[Any]` was required.
+
+3. So in general *mutable* containers are `invariant` and *mutable* containers are `covariant`
+
+
+
+# Variance for function parameters and return types
 
 For a function, if `A2 <: A1` and `B1 <: B2`, then `A1 => B1 <: A2 => B2`.
 
