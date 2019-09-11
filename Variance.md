@@ -4,7 +4,7 @@ Given `A <: B`  (i.e. A is a subtype of B)
 
 * If `C[A] <: C[B]`, `C` is covariant
 * If `C[A] >: C[B]`, `C` is contravariant
-* Otherwise C is nonvariant
+* Otherwise C is invariant
 
 <!-- code -->
 ```scala
