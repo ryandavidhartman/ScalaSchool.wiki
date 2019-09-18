@@ -1,6 +1,7 @@
 # Welcome to the Scala School wiki!
 
 ## Frameworks
+* [Play](https://github.com/ryandavidhartman/ScalaSchool/wiki/Play)
 * [Slick](https://github.com/ryandavidhartman/ScalaSchool/wiki/Slick)
 
 ## Glossary of Scala Terms
