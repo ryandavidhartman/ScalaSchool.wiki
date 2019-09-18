@@ -51,3 +51,56 @@ There are several ways to directly make sql statements using Slick, probably the
     sqlu"insert into suppliers values(150, 'The High Ground', '100 Coffee Lane', 'Meadows', 'CA', '93966')"
   )
 ``` 
+
+## Slick evolutions
+When you are using Slick in a Play application
+If you notice, we have not provided the table creation queries of our schema. To do this automatically on application start-up, we use the play-slick evolutions plugin.
+
+Our folder structure looks like:
+
+    ├── conf
+    │ ├── application.conf
+    │ ├── evolutions
+    │ │ └── default
+    │ │ └── 1.sql
+    │ └── routes
+By convention, we will create the 1.sql file in the conf/evolutions/{database-name}/ directory. In our case, it is in the conf/evolutions/default/ folder.
+
+The default folder signifies the database namespace to be used while executing 1.sql. The tables created in evolutions/default/1.sql will be persisted in the default database. Please refer to the following code:
+
+    # --- !Ups 
+ 
+    create table users (email VARCHAR NOT NULL PRIMARY KEY,passwdHash  
+    VARCHAR NOT NULL, creationTime BIGINT NOT NULL ); 
+ 
+    create table tokens(key VARCHAR NOT NULL  PRIMARY KEY , token
+    VARCHAR NOT NULL UNIQUE , validTill BIGINT NOT NULL) 
+ 
+    # --- !Downs 
+ 
+    drop table users; 
+    drop table tokens; 
+The !Ups contents of this file will be executed only the first time the application starts. It will not be executed if the application restarts in the future (unless the file content gets changed).
+
+The way it works is as follows:
+
+Play creates a meta-table PLAY_EVOLUTIONS in our database where it maintains the meta information
+In future, if we create the 2.sql file in the evolutions/default folder, then, during the next start-up of the application:
+It will execute the !Ups section of the 2.sql file.
+Suppose, in later releases, the contents of 2.sql have changed. In such cases, play will execute the !Downs section of the 2.sql file and then !Ups on 2.sql to ensure that the database is in sync with the codebase.
+If the contents of 2.sql do not change, no query will be executed from the file.
+The Play evolution plugin will execute 3.sql in case it is created in future.
+
+To summarize:
+
+!Ups describes our DDL and DML
+!Downs describes how to revert them
+With the help of PlaySlick Evolutions, these database queries become part of the application lifecycle. For this to happen, the following things need to be configured:
+
+    slick.dbs.default.driver="slick.driver.H2Driver
+    $"slick.dbs.default.db.driver="org.h2.Driver"
+    slick.dbs.default.db.url="jdbc:h2:~/h2"
+    slick.dbs.default.db.user=saslick.dbs.default.db.password=""
+In our application.conf, we provide the driver and database settings to PlaySlick. Notice the word default in the preceding statements, which represent the connection to the default namespace of db.
+
+We have provided a brief description of all the things we have used in building the preceding auth-app microservice. You can browse through the full codebase at https://github.com/scala-microservices-book/book-examples/tree/master/chapter-4/auth-app.
