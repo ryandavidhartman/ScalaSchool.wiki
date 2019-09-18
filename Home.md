@@ -1,7 +1,7 @@
 # Welcome to the Scala School wiki!
 
 ## Frameworks
-
+* [Slick](https://github.com/ryandavidhartman/ScalaSchool/wiki/Slick)
 
 ## Glossary of Scala Terms
 * [Call by Reference](https://github.com/ryandavidhartman/ScalaSchool/wiki/Evaluation-Rules)
