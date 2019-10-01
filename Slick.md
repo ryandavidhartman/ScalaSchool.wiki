@@ -1,7 +1,9 @@
 ## Brief introduction to Slick
 There are numerous libraries to make SQL calls to database using JDBC (_Java Database Connectivity_), which is the standard API in the JVM world to access relational databases. 
 
-[Slick](http://slick.lightbend.com) is is a database query and access library for Scala that provides an abstraction over JDBC.  Slick lets you access data from a relational database, and the experience is like dealing with *collections* rather than a database.  Although, in the background, it auto-generates SQL queries.
+[Slick](http://slick.lightbend.com) is is a database query and access library for Scala that provides an abstraction over JDBC.  Slick is not a ORM (Object-Relational Mapper) like Hibernate. Think of it more as a Scala DSL for JDBC that is *functional* and *asynchronous*
+
+Slick lets you access data from a relational database, and the experience is like dealing with *collections* rather than a database.  Although, in the background, it auto-generates SQL queries.
 
 For example, consider the following lines of code:
 <!-- code -->
@@ -10,7 +12,7 @@ For example, consider the following lines of code:
       user <- users if user.name == "bob@gmail.com"
     } yield (user.name, user.creationTime)
 ```
-This will generate an SQL command in the background as follows:
+Under the covers, this generates the following SQL command:
 
 <!-- code -->
 ```sql
