@@ -1,7 +1,5 @@
-#Brief introduction to Slick
-
 ## Introduction
-There are numerous libraries to make SQL calls to database using JDBC (_Java Database Connectivity_), which is the standard API in the JVM world to access relational databases. 
+There are numerous libraries to make SQL calls to databases using JDBC (_Java Database Connectivity_), which is the standard API in the JVM world for relational databases access, and at ANGI we use Slick for our Scala apps.
 
 [Slick](http://slick.lightbend.com) is is a database query and access library for Scala that provides an abstraction over JDBC.  Slick is not a ORM (Object-Relational Mapper) like Hibernate. Think of it more as a Scala DSL for JDBC that is *type safe*, *functional* and *asynchronous*
 
