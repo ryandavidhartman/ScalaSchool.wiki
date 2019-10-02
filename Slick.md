@@ -1,7 +1,9 @@
-## Brief introduction to Slick
+#Brief introduction to Slick
+
+## Introduction
 There are numerous libraries to make SQL calls to database using JDBC (_Java Database Connectivity_), which is the standard API in the JVM world to access relational databases. 
 
-[Slick](http://slick.lightbend.com) is is a database query and access library for Scala that provides an abstraction over JDBC.  Slick is not a ORM (Object-Relational Mapper) like Hibernate. Think of it more as a Scala DSL for JDBC that is *functional* and *asynchronous*
+[Slick](http://slick.lightbend.com) is is a database query and access library for Scala that provides an abstraction over JDBC.  Slick is not a ORM (Object-Relational Mapper) like Hibernate. Think of it more as a Scala DSL for JDBC that is *type safe*, *functional* and *asynchronous*
 
 Slick lets you access data from a relational database, and the experience is like dealing with *collections* rather than a database.  Although, in the background, it auto-generates SQL queries.
 
@@ -52,9 +54,21 @@ There are several ways to directly make sql statements using Slick, probably the
     sqlu"insert into suppliers values(49, 'Superior Coffee', '1 Party Place', 'Mendocino', 'CA', '95460')",
     sqlu"insert into suppliers values(150, 'The High Ground', '100 Coffee Lane', 'Meadows', 'CA', '93966')"
   )
-``` 
+```
+## Tables
+In Slick `Tables` are way of defining relationships between Scala types and the Database tables
 
-## Slick evolutions
+## Queries
+A Scala DSL for building SQL
+
+## Actions
+Allow us to sequence queries together and send them to the DB transactionally
+
+## Joins
+A facility to pull data from multiple sources
+ 
+
+## Play evolutions
 When you are using Slick in a [Play](https://github.com/ryandavidhartman/ScalaSchool/wiki/Play) application you can use the play-slick evolutions plugin to manage your DB schema.
 
 The Play app conf folder structure looks like:
