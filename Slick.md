@@ -56,6 +56,21 @@ There are several ways to directly make sql statements using Slick, probably the
 ## Tables
 In Slick `Tables` are way of defining relationships between Scala types and the Database tables
 
+Here we see the mapping between the `Coffee` case class and the Slick representation of the coffee table in the DB:
+
+<!-- code -->
+```scala
+case class Coffee(id: Long = 0, name: String)
+
+class CoffeeTable(tag: Tag) extends Table[Coffee](tag, "COFFEES") {
+  def id: Rep[Long] = column[Long]("COF_ID", O.PrimaryKey, O.AutoInc)
+  def name: Rep[String] = column[String]("COF_NAME")
+  
+  def * : ProvenShape[Coffee] = (id, name) <> (Coffee.tupled, Coffee.unapply)
+}
+```
+The `*` method is the so-called projection operator.  Here is defines how to take a tuple of `(id, name)` and convert back and forth between an instance of the `Coffee` case class.
+
 ## Queries
 A Scala DSL for building SQL
 
@@ -64,6 +79,8 @@ Allow us to sequence queries together and send them to the DB transactionally
 
 ## Joins
 A facility to pull data from multiple sources
+
+## Profiles
  
 
 ## Play evolutions
