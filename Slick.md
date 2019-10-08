@@ -53,8 +53,16 @@ There are several ways to directly make sql statements using Slick, probably the
     sqlu"insert into suppliers values(150, 'The High Ground', '100 Coffee Lane', 'Meadows', 'CA', '93966')"
   )
 ```
+## Fundamental concepts:
+In Slick there are five fundamental concepts we nee to understand: `Tables`, `Queries`, `Actions`, `Joins` and `Profiles`
+1. Tables are a way of defining relationships between Scala types and the Database tables
+1. Queries is a Scala DSL for building SQL
+1. Actions allow us to sequence queries together and send them to the DB transactionally
+1. Joins a facility to aggregate data from multiple sources
+1. Profiles or drivers are Slicks abstraction over different backend DB implementations (and their capabilities) allowing us to interact with them in a generic way
+
 ## Tables
-In Slick `Tables` are way of defining relationships between Scala types and the Database tables
+In Slick `Tables` are a way of defining relationships between Scala types and the Database tables
 
 Here we see the mapping between the `Coffee` case class and the Slick representation of the coffee table in the DB:
 
@@ -81,6 +89,7 @@ Allow us to sequence queries together and send them to the DB transactionally
 A facility to pull data from multiple sources
 
 ## Profiles
+Profiles or drivers are Slicks abstraction of supporting backend different DB implementations and their capabilities in a generic way.
  
 
 ## Play evolutions
