@@ -125,3 +125,5 @@ default = {
 
 In our application.conf, we provide the driver and database settings to Slick. Notice the word `default` in the preceding statements, which represent the connection to the default namespace of db.
 
+## Examples
+[Here](https://github.com/ryandavidhartman/SlickTutorial) are some code showing basic Scala Slick examples
