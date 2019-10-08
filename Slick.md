@@ -77,7 +77,7 @@ class CoffeeTable(tag: Tag) extends Table[Coffee](tag, "COFFEES") {
   def * : ProvenShape[Coffee] = (id, name) <> (Coffee.tupled, Coffee.unapply)
 }
 ```
-The `*` method is the so-called projection operator.  Here is defines how to take a tuple of `(id, name)` and convert back and forth between an instance of the `Coffee` case class.
+The `*` method is the so-called default projection for the table.  It defines how to take a tuple of `(id, name)` which are returned on DB reads convert it to an instance of the `Coffee` case class.  The the reverse for writes.  The `<>` (or bi-directional mapping operator) is optimized for case classes (with a simple apply method and an unapply method that wraps its result in an Option) but it can also be used with arbitrary mapping functions.  
 
 ## Queries
 A Scala DSL for building SQL
