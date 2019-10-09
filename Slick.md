@@ -1,3 +1,5 @@
+You can use the diff language tag to generate some colored text:
+
 ## Introduction
 There are numerous libraries to make SQL calls to databases using JDBC (_Java Database Connectivity_), which is the standard API in the JVM world for relational databases access, and at ANGI we use Slick for our Scala apps.
 
@@ -80,7 +82,69 @@ class CoffeeTable(tag: Tag) extends Table[Coffee](tag, "COFFEES") {
 The `*` method is the so-called default projection for the table.  It defines how to take a tuple of `(id, name)` which are returned on DB reads convert it to an instance of the `Coffee` case class.  The the reverse for writes.  The `<>` (or bi-directional mapping operator) is optimized for case classes (with a simple apply method and an unapply method that wraps its result in an Option) but it can also be used with arbitrary mapping functions.  
 
 ## Queries
-A Scala DSL for building SQL
+A Scala DSL for building SQL.  Actions are a way of grouping/ordering SQL and all of this operates in the run block provided by a db profile:
+
+<!-- code -->
+```scala
+    db.run(
+      CoffeeTable
+         .filter(_.price > 8.0)  // Here we create a query
+         .result // Here we convert it to an action 
+     )
+```
+
+### Look at some of the Select Query Combinators
+<!-- code -->
+```scala
+  lazy val suppliers: TableQuery[SupplierTable] = TableQuery[SupplierTable]
+
+  val selectAllQuery = suppliers  //This is the basic select all query
+  SELECT *
+  FROM SUPPLIERS;
+
+  val selectWhereQuery = suppliers  //select with a where clause
+    .filter(_.state === "Indiana")
+  SELECT *
+  FROM SUPPLIERS
+  WHERE state = 'Indiana';
+
+  val selectSortedQuery1 = suppliers  // select with a sort
+      .sortBy(_.name.asc)
+  SELECT *
+  FROM SUPPLIERS
+  ORDER BY name ASC;
+
+  val selectSortedQuery2 = suppliers  // another sort select
+      .sortBy(s => (s.state.asc, s.city.asc))
+  SELECT *
+  FROM SUPPLIERS
+  ORDER BY name ASC, city ASC;
+
+  val selectPagedQuery = suppliers  //paged select
+      .drop(2).take(1)
+  SELECT *
+  FROM SUPPLIERS
+  OFFSET 2 LIMIT 1;
+
+  val selectColumnsQuery1 = suppliers  //just select a single column
+      .map(_.name)
+  SELECT name
+  FROM SUPPLIERS;
+
+  val selectColumnsQuery2 = suppliers  //select two columns
+      .map(s => (s.name, s.state))
+ SELECT name, state
+ FROM SUPPLIERS;
+
+  val selectCombinedQuery = suppliers  //applying two sql operations
+      .filter(_.state === "Indiana")
+      .map(_.name)
+ SELECT name
+ FROM SUPPLIERS
+ WHERE state = 'Indiana'
+
+```
+
 
 ## Actions
 Allow us to sequence queries together and send them to the DB transactionally
