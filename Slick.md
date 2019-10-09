@@ -1,5 +1,3 @@
-You can use the diff language tag to generate some colored text:
-
 ## Introduction
 There are numerous libraries to make SQL calls to databases using JDBC (_Java Database Connectivity_), which is the standard API in the JVM world for relational databases access, and at ANGI we use Slick for our Scala apps.
 
