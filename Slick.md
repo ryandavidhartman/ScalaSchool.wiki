@@ -142,7 +142,6 @@ A Scala DSL for building SQL.  Actions are a way of grouping/ordering SQL and al
  SELECT name
  FROM SUPPLIERS
  WHERE state = 'Indiana'
-
 ```
 
 
