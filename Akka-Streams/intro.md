@@ -4,10 +4,10 @@ But in general the term "Stage" is more generic and also could refer to the vari
 
 ***
 Akka Stream's main shapes we will be dealing with are:
-
-* Source - has exactly 1 output
-* Flow - has exactly 1 input and 1 output
-* Sink - has exactly 1 input
+[Akka Streams](Akka-Streams/intro)
+* [Source](Source) - has exactly 1 output
+* [Flow](Flow) - has exactly 1 input and 1 output
+* [Sink](Sink) - has exactly 1 input
 
 
 <!-- code -->
