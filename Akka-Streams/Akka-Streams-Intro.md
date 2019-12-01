@@ -1,4 +1,4 @@
-In Akka Streams the "steps" of the processing pipeline (the Graph), are referred to as _stages_.
+≈In Akka Streams the "steps" of the processing pipeline (the Graph), are referred to as _stages_.
 The term _operator_ is used for the fluent DSL's API, such as map, filter, etc.
 But in general the term "Stage" is more generic and also could refer to the various fan-in and fan-out shapes.
 
