@@ -3,7 +3,7 @@
 ## Frameworks
 * [Play](https://github.com/ryandavidhartman/ScalaSchool/wiki/Play)
 * [Slick](https://github.com/ryandavidhartman/ScalaSchool/wiki/Slick)
-* [Akka Streams](Akka-Streams/Intro)
+* [Akka Streams](https://github.com/ryandavidhartman/ScalaSchool/wiki/Akka-Streams/Intro)
 
 ## Glossary of Scala Terms
 * [Call by Reference](https://github.com/ryandavidhartman/ScalaSchool/wiki/Evaluation-Rules)
