@@ -2,9 +2,14 @@
 
 <!-- code -->
 ```scala
-    def example1 = {expression}      // expression is evaluated whenever example1 is called
-    val example2 = {expression}      // expression is evaluated immediately when example2 is declared its value copied
-    lazy val example3 = {expression} // expression is evaluated once, but not until example3 is used
+    // expression is evaluated whenever example1 is called
+    def example1 = {expression}      
+    
+    // expression is evaluated immediately when example2 is declared its value copied
+    val example2 = {expression}
+
+    // expression is evaluated once, but not until example3 is used      
+    lazy val example3 = {expression} 
 ```
 
 
@@ -16,7 +21,12 @@
 
 <!-- code -->
 ```scala
-    def square(x: Double)    // call by value.  In the function we replace x with the value passed in
-    def square(x: => Double) // call by name.  In the function we replace x with the expression passed in.
-    def myFct(bindings: Int*) = { ... } // bindings is a sequence of int, containing a varying # of arguments
+    // call by value.  In the function we replace x with the value passed in
+    def square(x: Double)
+ 
+    // call by name.  In the function we replace x with the expression passed in.
+    def square(x: => Double)
+
+   // bindings is a sequence of int, containing a varying # of arguments 
+   def myFct(bindings: Int*) = { ... } 
 ```
