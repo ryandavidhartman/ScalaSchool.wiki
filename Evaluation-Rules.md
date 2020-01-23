@@ -21,10 +21,10 @@
 
 <!-- code -->
 ```scala
-    // call by value.  In the function we replace x with the value passed in
+    // call by value.  In the function we replace x with the value of the expression passed after evaluation
     def square(x: Double)
  
-    // call by name.  In the function we replace x with the expression passed in.
+    // call by name.  In the function we replace x with the expression itself that we passed in.
     def square(x: => Double)
 
    // bindings is a sequence of int, containing a varying # of arguments 
