@@ -8,6 +8,8 @@
 ```
 
 
+## Evaluation Rules for function parameters
+
 - Call by value: evaluates the function arguments before calling the function
 - Call by name: evaluates the function first, and then evaluates the arguments if need be
 - Variable numbers of args are also possible
