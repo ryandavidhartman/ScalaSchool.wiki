@@ -9,8 +9,7 @@
 * [Akka Streams](Akka-Streams/Akka-Streams-Intro)
 
 ## Glossary of Scala Terms
-* [Call by Reference](https://github.com/ryandavidhartman/ScalaSchool/wiki/Evaluation-Rules)
-* [Call by Value](https://github.com/ryandavidhartman/ScalaSchool/wiki/Evaluation-Rules)
+* [Call by Name and Call by Value](https://github.com/ryandavidhartman/ScalaSchool/wiki/Evaluation-Rules)
 * [Classes](https://github.com/ryandavidhartman/ScalaSchool/wiki/Classes)
 * [Class Hierarchies](https://github.com/ryandavidhartman/ScalaSchool/wiki/Classes#class-hierarchies)
 * [Collections](https://github.com/ryandavidhartman/ScalaSchool/wiki/Collections)
