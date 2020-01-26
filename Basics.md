@@ -14,7 +14,6 @@
   // specifying the type is optional.  The compiler figures out the type from type inference
   // val x3: String = 42 won't
 
-
   //some types
 
   val aBoolean: Boolean = true
