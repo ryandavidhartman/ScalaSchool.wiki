@@ -92,4 +92,6 @@ An _Expression_ is any bit of code that yields a result.  You can also say that 
   // the final expression in the code block.
 ```
 
+![Expressions](https://github.com/ryandavidhartman/ScalaSchool/blob/master/imgs/rtjvmExpressions.png)
+
  
