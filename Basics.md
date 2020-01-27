@@ -36,9 +36,9 @@
 
 # Expressions
 
-An _Expression_ is any bit of code that yields a result.  You can also say that an expression `evaluates to` a result or `results in` a value. Compare this to a _Statement_
+An _Expression_ is any bit of code that yields a result.  You can also say that an expression `evaluates to` a result or `results in` a value. Compare this to a an _Instruction_ or a _Statement_
 
-* Statements do not return results and are executed solely for their side effects
+* Instructions/Statements do not return results and are executed solely for their side effects
 * Expressions always return a result and often have no side effects at all.
 
 ```scala
