@@ -5,7 +5,7 @@ They are templates containing fields and methods. Like in Java, classes can be i
 
 In Scala there exists a special kind of class named case classes. You will learn about case classes during the course.
 
-Classes in Scala cannot have static members. You can use objects (see below) to achieve similar functionality as with static members in Java.
+Classes in Scala cannot have static members. You can use _Objects_ (see below) to achieve similar functionality as with static members in Java.
 
 ![Classes](https://github.com/ryandavidhartman/ScalaSchool/blob/master/imgs/rtjvm_oopBasics.png)
 
