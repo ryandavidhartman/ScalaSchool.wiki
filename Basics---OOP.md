@@ -7,6 +7,8 @@ In Scala there exists a special kind of class named case classes. You will learn
 
 Classes in Scala cannot have static members. You can use objects (see below) to achieve similar functionality as with static members in Java.
 
+![Classes](https://github.com/ryandavidhartman/ScalaSchool/blob/master/imgs/rtjvm_oopBasics.png)
+
 ## Traits
 Traits are like interfaces in Java, but they can also contain concrete members, i.e. method implementations or field definitions.
 
