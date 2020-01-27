@@ -57,7 +57,7 @@ a.x // 10
 a %%= 5 // Equivalent to a = a %% 5
 a.x // 50
 ```
-
+![Methods](https://github.com/ryandavidhartman/ScalaSchool/blob/master/imgs/rtjvmMethods.png)
 
 ## Traits
 Traits are like interfaces in Java, but they can also contain concrete members, i.e. method implementations or field definitions.
