@@ -2,6 +2,7 @@
 
 ## Intro
 * [Basics](https://github.com/ryandavidhartman/ScalaSchool/wiki/Basics)
+* [Basics - OOP](https://github.com/ryandavidhartman/ScalaSchool/wiki/Basics---OOP)
 
 ## Frameworks
 * [Play](https://github.com/ryandavidhartman/ScalaSchool/wiki/Play)
