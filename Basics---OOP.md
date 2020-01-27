@@ -1,5 +1,5 @@
 ## Classes
-Classes in Scala are very similar to classes in Java.
+_Classes_ in Scala are very similar to classes in Java.
 
 They are templates containing fields and methods. Like in Java, classes can be instantiated using the new construct, there can be many “instances” (or “objects”) of the same class.
 
