@@ -71,6 +71,8 @@ Traits are like interfaces in Java, but they can also contain concrete members, 
 ## Objects
 Object in Scala are like classes, but for every object definition there is only one single instance. It is not possible to create instances of objects using new, instead you can just access the members (methods or fields) of an object using its name.
 
+![Objects](https://github.com/ryandavidhartman/ScalaSchool/blob/master/imgs/rtjvmObjects.png)
+
 ## Class Definitions
 
 <!-- code -->
